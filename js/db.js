@@ -1,1 +1,86 @@
-LyogUmVjZWlwdFNuYXAgSW5kZXhlZERCIGxheWVyLiBQdXJlIGxvY2FsLCB6ZXJvIGJhY2tlbmQsIHplcm8gbmV0d29yay4gKi8KKGZ1bmN0aW9uICgpIHsKICAndXNlIHN0cmljdCc7CiAgY29uc3QgREJfTkFNRSA9ICdyZWNlaXB0c25hcCc7CiAgY29uc3QgREJfVkVSU0lPTiA9IDE7CiAgY29uc3QgU1RPUkUgPSAncmVjZWlwdHMnOwoKICBsZXQgX2RiID0gbnVsbDsKCiAgZnVuY3Rpb24gb3BlbigpIHsKICAgIGlmIChfZGIpIHJldHVybiBQcm9taXNlLnJlc29sdmUoX2RiKTsKICAgIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICAgIGNvbnN0IHJlcSA9IGluZGV4ZWREQi5vcGVuKERCX05BTUUsIERCX1ZFUlNJT04pOwogICAgICByZXEub251cGdyYWRlbmVlZGVkID0gKGUpID0+IHsKICAgICAgICBjb25zdCBkYiA9IGUudGFyZ2V0LnJlc3VsdDsKICAgICAgICBpZiAoIWRiLm9iamVjdFN0b3JlTmFtZXMuY29udGFpbnMoU1RPUkUpKSB7CiAgICAgICAgICBjb25zdCBzdG9yZSA9IGRiLmNyZWF0ZU9iamVjdFN0b3JlKFNUT1JFLCB7IGtleVBhdGg6ICdpZCcsIGF1dG9JbmNyZW1lbnQ6IHRydWUgfSk7CiAgICAgICAgICBzdG9yZS5jcmVhdGVJbmRleCgnZGF0ZScsICdkYXRlSVNPJywgeyB1bmlxdWU6IGZhbHNlIH0pOwogICAgICAgICAgc3RvcmUuY3JlYXRlSW5kZXgoJ2NhdGVnb3J5JywgJ2NhdGVnb3J5JywgeyB1bmlxdWU6IGZhbHNlIH0pOwogICAgICAgICAgc3RvcmUuY3JlYXRlSW5kZXgoJ2Ftb3VudENlbnRzJywgJ2Ftb3VudENlbnRzJywgeyB1bmlxdWU6IGZhbHNlIH0pOwogICAgICAgIH0KICAgICAgfTsKICAgICAgcmVxLm9uc3VjY2VzcyA9ICgpID0+IHsgX2RiID0gcmVxLnJlc3VsdDsgcmVzb2x2ZShfZGIpOyB9OwogICAgICByZXEub25lcnJvciA9ICgpID0+IHJlamVjdChyZXEuZXJyb3IpOwogICAgfSk7CiAgfQoKICBmdW5jdGlvbiBhZGQocmVjKSB7CiAgICByZXR1cm4gb3BlbigpLnRoZW4oKGRiKSA9PiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICAgIGNvbnN0IHQgPSBkYi50cmFuc2FjdGlvbihTVE9SRSwgJ3JlYWR3cml0ZScpOwogICAgICBjb25zdCBzID0gdC5vYmplY3RTdG9yZShTVE9SRSk7CiAgICAgIGNvbnN0IHIgPSBzLmFkZChyZWMpOwogICAgICByLm9uc3VjY2VzcyA9ICgpID0+IHJlc29sdmUoci5yZXN1bHQpOwogICAgICB0Lm9uZXJyb3IgPSAoKSA9PiByZWplY3QodC5lcnJvcik7CiAgICAgIHQub25hYm9ydCA9ICgpID0+IHJlamVjdCh0LmVycm9yKTsKICAgIH0pKTsKICB9CgogIGZ1bmN0aW9uIHVwZGF0ZShpZCwgY2hhbmdlcykgewogICAgcmV0dXJuIG9wZW4oKS50aGVuKChkYikgPT4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICBjb25zdCB0ID0gZGIudHJhbnNhY3Rpb24oU1RPUkUsICdyZWFkd3JpdGUnKTsKICAgICAgY29uc3QgcyA9IHQub2JqZWN0U3RvcmUoU1RPUkUpOwogICAgICBjb25zdCBnZXQgPSBzLmdldChpZCk7CiAgICAgIGdldC5vbnN1Y2Nlc3MgPSAoKSA9PiB7CiAgICAgICAgY29uc3QgY3VyID0gZ2V0LnJlc3VsdCB8fCB7fTsKICAgICAgICBjb25zdCBuZXh0ID0gT2JqZWN0LmFzc2lnbih7fSwgY3VyLCBjaGFuZ2VzLCB7IHVwZGF0ZWRBdDogRGF0ZS5ub3coKSB9KTsKICAgICAgICBzLnB1dChuZXh0KTsKICAgICAgICByZXNvbHZlKG5leHQpOwogICAgICB9OwogICAgICBnZXQub25lcnJvciA9ICgpID0+IHJlamVjdChnZXQuZXJyb3IpOwogICAgICB0Lm9uZXJyb3IgPSAoKSA9PiByZWplY3QodC5lcnJvcik7CiAgICAgIHQub25hYm9ydCA9ICgpID0+IHJlamVjdCh0LmVycm9yKTsKICAgIH0pKTsKICB9CgogIGZ1bmN0aW9uIHJlbW92ZShpZCkgewogICAgcmV0dXJuIG9wZW4oKS50aGVuKChkYikgPT4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICBjb25zdCB0ID0gZGIudHJhbnNhY3Rpb24oU1RPUkUsICdyZWFkd3JpdGUnKTsKICAgICAgdC5vYmplY3RTdG9yZShTVE9SRSkuZGVsZXRlKGlkKTsKICAgICAgdC5vbmNvbXBsZXRlID0gKCkgPT4gcmVzb2x2ZSgpOwogICAgICB0Lm9uZXJyb3IgPSAoKSA9PiByZWplY3QodC5lcnJvcik7CiAgICAgIHQub25hYm9ydCA9ICgpID0+IHJlamVjdCh0LmVycm9yKTsKICAgIH0pKTsKICB9CgogIGZ1bmN0aW9uIGdldEFsbCgpIHsKICAgIHJldHVybiBvcGVuKCkudGhlbigoZGIpID0+IG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgICAgY29uc3QgdCA9IGRiLnRyYW5zYWN0aW9uKFNUT1JFLCAncmVhZG9ubHknKTsKICAgICAgY29uc3QgciA9IHQub2JqZWN0U3RvcmUoU1RPUkUpLmdldEFsbCgpOwogICAgICByLm9uc3VjY2VzcyA9ICgpID0+IHJlc29sdmUoci5yZXN1bHQgfHwgW10pOwogICAgICByLm9uZXJyb3IgPSAoKSA9PiByZWplY3Qoci5lcnJvcik7CiAgICB9KSk7CiAgfQoKICBmdW5jdGlvbiBjbGVhcigpIHsKICAgIHJldHVybiBvcGVuKCkudGhlbigoZGIpID0+IG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgICAgY29uc3QgdCA9IGRiLnRyYW5zYWN0aW9uKFNUT1JFLCAncmVhZHdyaXRlJyk7CiAgICAgIHQub2JqZWN0U3RvcmUoU1RPUkUpLmNsZWFyKCk7CiAgICAgIHQub25jb21wbGV0ZSA9ICgpID0+IHJlc29sdmUoKTsKICAgICAgdC5vbmVycm9yID0gKCkgPT4gcmVqZWN0KHQuZXJyb3IpOwogICAgICB0Lm9uYWJvcnQgPSAoKSA9PiByZWplY3QodC5lcnJvcik7CiAgICB9KSk7CiAgfQoKICB3aW5kb3cuUlNkYiA9IHsgb3BlbiwgZ2V0QWxsLCBhZGQsIHVwZGF0ZSwgcmVtb3ZlLCBjbGVhciB9Owp9KSgpOwo=
+/* ReceiptSnap IndexedDB layer. Pure local, zero backend, zero network. */
+(function () {
+  'use strict';
+  const DB_NAME = 'receiptsnap';
+  const DB_VERSION = 1;
+  const STORE = 'receipts';
+
+  let _db = null;
+
+  function open() {
+    if (_db) return Promise.resolve(_db);
+    return new Promise((resolve, reject) => {
+      const req = indexedDB.open(DB_NAME, DB_VERSION);
+      req.onupgradeneeded = (e) => {
+        const db = e.target.result;
+        if (!db.objectStoreNames.contains(STORE)) {
+          const store = db.createObjectStore(STORE, { keyPath: 'id', autoIncrement: true });
+          store.createIndex('date', 'dateISO', { unique: false });
+          store.createIndex('category', 'category', { unique: false });
+          store.createIndex('amountCents', 'amountCents', { unique: false });
+        }
+      };
+      req.onsuccess = () => { _db = req.result; resolve(_db); };
+      req.onerror = () => reject(req.error);
+    });
+  }
+
+  function add(rec) {
+    return open().then((db) => new Promise((resolve, reject) => {
+      const t = db.transaction(STORE, 'readwrite');
+      const s = t.objectStore(STORE);
+      const r = s.add(rec);
+      r.onsuccess = () => resolve(r.result);
+      t.onerror = () => reject(t.error);
+      t.onabort = () => reject(t.error);
+    }));
+  }
+
+  function update(id, changes) {
+    return open().then((db) => new Promise((resolve, reject) => {
+      const t = db.transaction(STORE, 'readwrite');
+      const s = t.objectStore(STORE);
+      const get = s.get(id);
+      get.onsuccess = () => {
+        const cur = get.result || {};
+        const next = Object.assign({}, cur, changes, { updatedAt: Date.now() });
+        s.put(next);
+        resolve(next);
+      };
+      get.onerror = () => reject(get.error);
+      t.onerror = () => reject(t.error);
+      t.onabort = () => reject(t.error);
+    }));
+  }
+
+  function remove(id) {
+    return open().then((db) => new Promise((resolve, reject) => {
+      const t = db.transaction(STORE, 'readwrite');
+      t.objectStore(STORE).delete(id);
+      t.oncomplete = () => resolve();
+      t.onerror = () => reject(t.error);
+      t.onabort = () => reject(t.error);
+    }));
+  }
+
+  function getAll() {
+    return open().then((db) => new Promise((resolve, reject) => {
+      const t = db.transaction(STORE, 'readonly');
+      const r = t.objectStore(STORE).getAll();
+      r.onsuccess = () => resolve(r.result || []);
+      r.onerror = () => reject(r.error);
+    }));
+  }
+
+  function clear() {
+    return open().then((db) => new Promise((resolve, reject) => {
+      const t = db.transaction(STORE, 'readwrite');
+      t.objectStore(STORE).clear();
+      t.oncomplete = () => resolve();
+      t.onerror = () => reject(t.error);
+      t.onabort = () => reject(t.error);
+    }));
+  }
+
+  window.RSdb = { open, getAll, add, update, remove, clear };
+})();
