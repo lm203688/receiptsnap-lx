@@ -1,1 +1,37 @@
-LyogUmVjZWlwdFNuYXAgc2VydmljZSB3b3JrZXI6IG9mZmxpbmUtZmlyc3Qgc2hlbGwgY2FjaGluZy4KICAgWmVybyBkZXBlbmRlbmNpZXMuIFBoYXNlIDEgaGFzIG5vIHRoaXJkLXBhcnR5IGNhbGxzIGF0IGFsbC4gKi8KY29uc3QgQ0FDSEUgPSAncmVjZWlwdHNuYXAtdjEnOwpjb25zdCBBU1NFVFMgPSBbCiAgJy4vJywKICAnLi9pbmRleC5odG1sJywKICAnLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCcsCiAgJy4vY3NzL3N0eWxlcy5jc3MnLAogICcuL2pzL2FwcC5qcycsCiAgJy4vanMvZGIuanMnLAogICcuL2pzL3N1bW1hcnkuanMnLAogICcuL2pzL2V4cG9ydC5qcycsCiAgJy4vanMvZXh0cmFjdC5qcycsCiAgJy4vanMvbGltaXQuanMnCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ2luc3RhbGwnLCAoZSkgPT4gewogIGUud2FpdFVudGlsKGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKChjKSA9PiBjLmFkZEFsbChBU1NFVFMpKS50aGVuKCgpID0+IHNlbGYuc2tpcFdhaXRpbmcoKSkpOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignYWN0aXZhdGUnLCAoZSkgPT4gewogIGUud2FpdFVudGlsKAogICAgY2FjaGVzLmtleXMoKS50aGVuKChrZXlzKSA9PiBQcm9taXNlLmFsbChrZXlzLmZpbHRlcigoaykgPT4gayAhPT0gQ0FDSEUpLm1hcCgoaykgPT4gY2FjaGVzLmRlbGV0ZShrKSkpKS50aGVuKCgpID0+IHNlbGYuY2xpZW50cy5jbGFpbSgpKQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdmZXRjaCcsIChlKSA9PiB7CiAgY29uc3QgdXJsID0gbmV3IFVSTChlLnJlcXVlc3QudXJsKTsKICBpZiAoZS5yZXF1ZXN0Lm1ldGhvZCAhPT0gJ0dFVCcgfHwgdXJsLm9yaWdpbiAhPT0gc2VsZi5sb2NhdGlvbi5vcmlnaW4pIHJldHVybjsKICBlLnJlc3BvbmRXaXRoKAogICAgY2FjaGVzLm1hdGNoKGUucmVxdWVzdCkudGhlbigoaGl0KSA9PiBoaXQgfHwgZmV0Y2goZS5yZXF1ZXN0KS50aGVuKChyZXMpID0+IHsKICAgICAgY29uc3QgY29weSA9IHJlcy5jbG9uZSgpOwogICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbigoYykgPT4gYy5wdXQoZS5yZXF1ZXN0LCBjb3B5KSk7CiAgICAgIHJldHVybiByZXM7CiAgICB9KS5jYXRjaCgoKSA9PiBjYWNoZXMubWF0Y2goJy4vaW5kZXguaHRtbCcpKSkKICApOwp9KTsK
+/* ReceiptSnap service worker: offline-first shell caching.
+   Zero dependencies. Phase 1 has no third-party calls at all. */
+const CACHE = 'receiptsnap-v1';
+const ASSETS = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './css/styles.css',
+  './js/app.js',
+  './js/db.js',
+  './js/summary.js',
+  './js/export.js',
+  './js/extract.js',
+  './js/limit.js'
+];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (e) => {
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== self.location.origin) return;
+  e.respondWith(
+    caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(e.request, copy));
+      return res;
+    }).catch(() => caches.match('./index.html')))
+  );
+});
