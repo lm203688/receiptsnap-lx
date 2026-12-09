@@ -1,1 +1,36 @@
-LyogUmVjZWlwdFNuYXAgZnJlZS10aWVyIEFJIGV4dHJhY3Rpb24gbGltaXQgKHNvZnQsIGxvY2FsKS4KICAgVGhlIGNvdW50ZXIgaXMgbG9jYWwtb25seSBhbmQgY2FuIGJlIHJlc2V0IGJ5IGNsZWFyaW5nIHNpdGUgc3RvcmFnZSwgc28gdGhlIHN0b3JlCiAgIGRlc2NyaXB0aW9uIHVzZXMgYSBzb2Z0ICJ1cCB0byB+MjAiIHdvcmRpbmcuIE1hbnVhbCBlbnRyeSBpcyBuZXZlciBsaW1pdGVkLiAqLwooZnVuY3Rpb24gKCkgewogICd1c2Ugc3RyaWN0JzsKICBjb25zdCBQUkVGSVggPSAncmVjZWlwdHNuYXBfYWlfJzsKICBjb25zdCBNQVhfRlJFRSA9IDIwOwoKICBmdW5jdGlvbiBtb250aEtleSgpIHsKICAgIGNvbnN0IGQgPSBuZXcgRGF0ZSgpOwogICAgcmV0dXJuIGQuZ2V0RnVsbFllYXIoKSArICctJyArIFN0cmluZyhkLmdldE1vbnRoKCkgKyAxKS5wYWRTdGFydCgyLCAnMCcpOwogIH0KCiAgZnVuY3Rpb24gZ2V0VXNhZ2UoKSB7CiAgICB0cnkgeyByZXR1cm4gcGFyc2VJbnQod2luZG93LmxvY2FsU3RvcmFnZS5nZXRJdGVtKFBSRUZJWCArIG1vbnRoS2V5KCkpIHx8ICcwJywgMTApIHx8IDA7IH0KICAgIGNhdGNoIChlKSB7IHJldHVybiAwOyB9CiAgfQoKICBmdW5jdGlvbiByZW1haW5pbmcoKSB7CiAgICByZXR1cm4gTWF0aC5tYXgoMCwgTUFYX0ZSRUUgLSBnZXRVc2FnZSgpKTsKICB9CgogIGZ1bmN0aW9uIGNhbkV4dHJhY3QoKSB7CiAgICByZXR1cm4gcmVtYWluaW5nKCkgPiAwOwogIH0KCiAgZnVuY3Rpb24gcmVjb3JkVXNhZ2UoKSB7CiAgICB0cnkgeyB3aW5kb3cubG9jYWxTdG9yYWdlLnNldEl0ZW0oUFJFRklYICsgbW9udGhLZXkoKSwgU3RyaW5nKGdldFVzYWdlKCkgKyAxKSk7IH0gY2F0Y2ggKGUpIHt9CiAgfQoKICBmdW5jdGlvbiByZXNldCgpIHsKICAgIHRyeSB7IHdpbmRvdy5sb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbShQUkVGSVggKyBtb250aEtleSgpKTsgfSBjYXRjaCAoZSkge30KICB9CgogIHdpbmRvdy5SU2xpbWl0ID0geyBNQVhfRlJFRSwgZ2V0VXNhZ2UsIHJlbWFpbmluZywgY2FuRXh0cmFjdCwgcmVjb3JkVXNhZ2UsIHJlc2V0LCBtb250aEtleSB9Owp9KSgpOwo=
+/* ReceiptSnap free-tier AI extraction limit (soft, local).
+   The counter is local-only and can be reset by clearing site storage, so the store
+   description uses a soft "up to ~20" wording. Manual entry is never limited. */
+(function () {
+  'use strict';
+  const PREFIX = 'receiptsnap_ai_';
+  const MAX_FREE = 20;
+
+  function monthKey() {
+    const d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+  }
+
+  function getUsage() {
+    try { return parseInt(window.localStorage.getItem(PREFIX + monthKey()) || '0', 10) || 0; }
+    catch (e) { return 0; }
+  }
+
+  function remaining() {
+    return Math.max(0, MAX_FREE - getUsage());
+  }
+
+  function canExtract() {
+    return remaining() > 0;
+  }
+
+  function recordUsage() {
+    try { window.localStorage.setItem(PREFIX + monthKey(), String(getUsage() + 1)); } catch (e) {}
+  }
+
+  function reset() {
+    try { window.localStorage.removeItem(PREFIX + monthKey()); } catch (e) {}
+  }
+
+  window.RSlimit = { MAX_FREE, getUsage, remaining, canExtract, recordUsage, reset, monthKey };
+})();
