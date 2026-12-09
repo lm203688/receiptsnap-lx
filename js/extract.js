@@ -1,1 +1,165 @@
-LyogUmVjZWlwdFNuYXAgQllPSyB2aXNpb24gZXh0cmFjdGlvbiAoUGhhc2UgMikuCiAgIFByb3ZpZGVyIHN1cHBvcnQgaXMgZ2F0ZWQgYnkgYnJvd3NlciBDT1JTLiBTcGlrZSByZXN1bHQgKDIwMjYtMTItMDkpOgogICAtIEdlbWluaTogYnJvd3NlciBDT1JTIHN1cHBvcnRlZCAoZG9jdW1lbnRlZDsgR29vZ2xlIEFJIFN0dWRpbyBjYWxscyBpdCBmcm9tIHRoZSBicm93c2VyKS4KICAgICBDb3VsZCBub3QgYmUgbWFjaGluZS12ZXJpZmllZCBoZXJlIGR1ZSB0byBsb2NhbCBlZ3Jlc3MsIHNvIHJlYWwta2V5IGVuZC10by1lbmQgaXMgYQogICAgIHVzZXItc2lkZSB2ZXJpZmljYXRpb24gZ2F0ZS4KICAgLSBPcGVuQUk6IGFwaS5vcGVuYWkuY29tIGRvZXMgbm90IHNlbmQgQWNjZXNzLUNvbnRyb2wtQWxsb3ctT3JpZ2luIChkb2N1bWVudGVkKSAtPiBub3QKICAgICBicm93c2VyLXZpYWJsZSwgZXhjbHVkZWQgZnJvbSB2MS4gTm8gcHJveHkgaXMgdXNlZCAocHJveHkgd291bGQgbWFrZSB1cyBhIGRhdGEgcmVsYXkpLgogICAtIEFudGhyb3BpYzogcHJlZmxpZ2h0IENPUlMgYmxvY2tlZCBmcm9tIGEgYnJvd3NlciBvcmlnaW4gKHZlcmlmaWVkLCBubyBBQ0FPIGhlYWRlcikgLT4KICAgICBleGNsdWRlZCBmcm9tIHYxLgogICBNb2NrIG1vZGUgZHJpdmVzIHRoZSBwcmVmaWxsIGZsb3cgb2ZmbGluZSB3aXRoIGEgZGV0ZXJtaW5pc3RpYyBmaXh0dXJlLiAqLwooZnVuY3Rpb24gKCkgewogICd1c2Ugc3RyaWN0JzsKCiAgY29uc3QgQ0FURUdPUklFUyA9IFsnRm9vZCcsICdUcmF2ZWwnLCAnU29mdHdhcmUnLCAnT2ZmaWNlJywgJ1V0aWxpdGllcycsICdFbnRlcnRhaW5tZW50JywgJ01lZGljYWwnLCAnRWR1Y2F0aW9uJywgJ1RyYW5zcG9ydGF0aW9uJywgJ090aGVyJ107CgogIC8vIFByb3ZpZGVyIHN1cHBvcnQgbWF0cml4ICh2MSkuIG9wZW5haSAvIGFudGhyb3BpYyBhcmUgZGlzYWJsZWQgZm9yIGJyb3dzZXIgQ09SUyByZWFzb25zLgogIGNvbnN0IFBST1ZJREVSUyA9IHsKICAgIGdlbWluaTogeyBsYWJlbDogJ0dlbWluaScsIHN1cHBvcnRlZDogdHJ1ZSwgcmVhc29uOiAnJyB9LAogICAgb3BlbmFpOiB7IGxhYmVsOiAnT3BlbkFJJywgc3VwcG9ydGVkOiBmYWxzZSwgcmVhc29uOiAnT3BlbkFJIGlzIG5vdCBzdXBwb3J0ZWQgaW4gdGhlIGJyb3dzZXIgKG5vIENPUlMpLiBSZWNlaXB0U25hcCBkb2VzIG5vdCBwcm94eSDigJQgYSBwcm94eSB3b3VsZCB0dXJuIHVzIGludG8gYSBkYXRhIHJlbGF5LicgfSwKICAgIGFudGhyb3BpYzogeyBsYWJlbDogJ0FudGhyb3BpYycsIHN1cHBvcnRlZDogZmFsc2UsIHJlYXNvbjogJ0FudGhyb3BpYyBpcyBub3Qgc3VwcG9ydGVkIGluIHRoZSBicm93c2VyIChDT1JTIGJsb2NrZWQpLiBSZWNlaXB0U25hcCBkb2VzIG5vdCBwcm94eSDigJQgYSBwcm94eSB3b3VsZCB0dXJuIHVzIGludG8gYSBkYXRhIHJlbGF5LicgfQogIH07CgogIGNvbnN0IEdFTUlOSV9VUkwgPSAnaHR0cHM6Ly9nZW5lcmF0aXZlbGFuZ3VhZ2UuZ29vZ2xlYXBpcy5jb20vdjFiZXRhL21vZGVscy9nZW1pbmktMi4wLWZsYXNoOmdlbmVyYXRlQ29udGVudCc7CgogIGNvbnN0IFBST01QVCA9CiAgICAnWW91IGFyZSBhIHJlY2VpcHQgZGF0YSBleHRyYWN0b3IuIEFuYWx5emUgdGhlIHJlY2VpcHQgaW1hZ2UgYW5kIHJlc3BvbmQgd2l0aCBKU09OIG9ubHkuICcgKwogICAgJ1VzZSB0aGlzIGV4YWN0IHNoYXBlOiB7Im1lcmNoYW50Ijogc3RyaW5nfG51bGwsICJkYXRlIjogIllZWVktTU0tREQifG51bGwsICJhbW91bnQiOiBudW1iZXJ8bnVsbCAoMiBkZWNpbWFscyksICcgKwogICAgJyJjdXJyZW5jeSI6IHN0cmluZyAoSVNPIDQyMTcsIGRlZmF1bHQgIlVTRCIpLCAiY2F0ZWdvcnkiOiBzdHJpbmd8bnVsbCAob25lIG9mICcgKyBDQVRFR09SSUVTLmpvaW4oJywgJykgKyAnKSwgIm5vdGUiOiBzdHJpbmd8bnVsbH0uICcgKwogICAgJ0lmIGEgZmllbGQgaXMgdW5yZWFkYWJsZSBvciBhYnNlbnQsIHVzZSBudWxsLiBEbyBub3QgaW52ZW50IHZhbHVlcy4gUmV0dXJuIEpTT04gb25seS4nOwoKICAvLyBEZXRlcm1pbmlzdGljIG1vY2sgbWF0Y2hpbmcgZGVzaWduX2cxX3JlY2VpcHRzbmFwLm1kIEFwcGVuZGl4IEIuCiAgY29uc3QgTU9DSyA9IHsKICAgIG1lcmNoYW50OiAnU3RhcmJ1Y2tzJywKICAgIGRhdGU6ICcyMDI2LTEyLTAxJywKICAgIGFtb3VudDogNC43NSwKICAgIGN1cnJlbmN5OiAnVVNEJywKICAgIGNhdGVnb3J5OiAnRm9vZCcsCiAgICBub3RlOiBudWxsCiAgfTsKCiAgZnVuY3Rpb24gaW1hZ2VUb0Jhc2U2NChmaWxlKSB7CiAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICBjb25zdCByZWFkZXIgPSBuZXcgRmlsZVJlYWRlcigpOwogICAgICByZWFkZXIub25sb2FkID0gKCkgPT4gewogICAgICAgIGNvbnN0IHMgPSBTdHJpbmcocmVhZGVyLnJlc3VsdCB8fCAnJyk7CiAgICAgICAgY29uc3QgbSA9IHMubWF0Y2goL15kYXRhOihbXjtdKyk7YmFzZTY0LCguKikkL3MpOwogICAgICAgIGlmICghbSkgeyByZWplY3QobmV3IEVycm9yKCdDb3VsZCBub3QgcmVhZCBpbWFnZSBmaWxlLicpKTsgcmV0dXJuOyB9CiAgICAgICAgcmVzb2x2ZSh7IG1pbWVUeXBlOiBtWzFdLCBkYXRhOiBtWzJdIH0pOwogICAgICB9OwogICAgICByZWFkZXIub25lcnJvciA9ICgpID0+IHJlamVjdChyZWFkZXIuZXJyb3IgfHwgbmV3IEVycm9yKCdDb3VsZCBub3QgcmVhZCBpbWFnZSBmaWxlLicpKTsKICAgICAgcmVhZGVyLnJlYWRBc0RhdGFVUkwoZmlsZSk7CiAgICB9KTsKICB9CgogIGZ1bmN0aW9uIHN0cmlwSnNvbih0ZXh0KSB7CiAgICBjb25zdCBtID0gU3RyaW5nKHRleHQgfHwgJycpLm1hdGNoKC9ce1tcc1xTXSpcfS8pOwogICAgcmV0dXJuIG0gPyBtWzBdIDogJyc7CiAgfQoKICAvLyBTY2hlbWEgdmFsaWRhdGlvbjogcmV0dXJucyB7IHZhbGlkLCBlcnJvcnMsIGRhdGEgfS4gQW1vdW50IG11c3QgYmUgYSBmaW5pdGUgMi1kZWNpbWFsIG51bWJlci4KICBmdW5jdGlvbiB2YWxpZGF0ZUV4dHJhY3Rpb24ob2JqLCBjYXRlZ29yaWVzKSB7CiAgICBjb25zdCBjYXRzID0gY2F0ZWdvcmllcyB8fCBDQVRFR09SSUVTOwogICAgY29uc3QgZXJyb3JzID0gW107CiAgICBjb25zdCBkYXRhID0gewogICAgICBtZXJjaGFudDogb2JqICYmIHR5cGVvZiBvYmoubWVyY2hhbnQgPT09ICdzdHJpbmcnID8gb2JqLm1lcmNoYW50IDogKG9iaiAmJiBvYmoubWVyY2hhbnQgPT0gbnVsbCA/IG51bGwgOiAob2JqICYmIHR5cGVvZiBvYmoubWVyY2hhbnQgPT09ICdzdHJpbmcnID8gb2JqLm1lcmNoYW50IDogbnVsbCkpLAogICAgICBkYXRlOiBvYmogJiYgdHlwZW9mIG9iai5kYXRlID09PSAnc3RyaW5nJyAmJiAvXlxkezR9LVxkezJ9LVxkezJ9JC8udGVzdChvYmouZGF0ZSkgPyBvYmouZGF0ZSA6IG51bGwsCiAgICAgIGFtb3VudDogb2JqICYmIHR5cGVvZiBvYmouYW1vdW50ID09PSAnbnVtYmVyJyAmJiBpc0Zpbml0ZShvYmouYW1vdW50KSA/IG9iai5hbW91bnQgOiBudWxsLAogICAgICBjdXJyZW5jeTogb2JqICYmIHR5cGVvZiBvYmouY3VycmVuY3kgPT09ICdzdHJpbmcnID8gb2JqLmN1cnJlbmN5IDogJ1VTRCcsCiAgICAgIGNhdGVnb3J5OiBvYmogJiYgdHlwZW9mIG9iai5jYXRlZ29yeSA9PT0gJ3N0cmluZycgJiYgY2F0cy5pbmNsdWRlcyhvYmouY2F0ZWdvcnkpID8gb2JqLmNhdGVnb3J5IDogbnVsbCwKICAgICAgbm90ZTogb2JqICYmIHR5cGVvZiBvYmoubm90ZSA9PT0gJ3N0cmluZycgPyBvYmoubm90ZSA6IChvYmogJiYgb2JqLm5vdGUgPT0gbnVsbCA/ICcnIDogU3RyaW5nKChvYmogJiYgb2JqLm5vdGUpIHx8ICcnKSkKICAgIH07CiAgICBpZiAob2JqICYmIG9iai5tZXJjaGFudCA9PSBudWxsKSBlcnJvcnMucHVzaCgnbWVyY2hhbnQnKTsKICAgIGlmIChvYmogJiYgb2JqLmRhdGUgPT0gbnVsbCkgZXJyb3JzLnB1c2goJ2RhdGUnKTsKICAgIGlmIChkYXRhLmFtb3VudCA9PT0gbnVsbCB8fCAhKE1hdGguYWJzKE1hdGgucm91bmQoZGF0YS5hbW91bnQgKiAxMDApIC0gZGF0YS5hbW91bnQgKiAxMDApIDwgMWUtOSkpIGVycm9ycy5wdXNoKCdhbW91bnQnKTsKICAgIGlmICghY2F0cy5pbmNsdWRlcyhkYXRhLmNhdGVnb3J5KSkgZXJyb3JzLnB1c2goJ2NhdGVnb3J5Jyk7CiAgICByZXR1cm4geyB2YWxpZDogZXJyb3JzLmxlbmd0aCA9PT0gMCwgZXJyb3JzLCBkYXRhIH07CiAgfQoKICBhc3luYyBmdW5jdGlvbiBnZW1pbmlFeHRyYWN0KGFwaUtleSwgZmlsZSkgewogICAgY29uc3QgaW1nID0gYXdhaXQgaW1hZ2VUb0Jhc2U2NChmaWxlKTsKICAgIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKEdFTUlOSV9VUkwsIHsKICAgICAgbWV0aG9kOiAnUE9TVCcsCiAgICAgIGhlYWRlcnM6IHsgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJywgJ3gtZ29vZy1hcGkta2V5JzogYXBpS2V5IH0sCiAgICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KHsKICAgICAgICBjb250ZW50czogW3sKICAgICAgICAgIHJvbGU6ICd1c2VyJywKICAgICAgICAgIHBhcnRzOiBbCiAgICAgICAgICAgIHsgdGV4dDogUFJPTVBUIH0sCiAgICAgICAgICAgIHsgaW5saW5lX2RhdGE6IHsgbWltZVR5cGU6IGltZy5taW1lVHlwZSwgZGF0YTogaW1nLmRhdGEgfSB9CiAgICAgICAgICBdCiAgICAgICAgfV0sCiAgICAgICAgZ2VuZXJhdGlvbkNvbmZpZzogeyB0ZW1wZXJhdHVyZTogMCB9CiAgICAgIH0pCiAgICB9KTsKICAgIGlmICghcmVzLm9rKSB7CiAgICAgIGxldCBtc2cgPSAnUmVxdWVzdCBmYWlsZWQgKEhUVFAgJyArIHJlcy5zdGF0dXMgKyAnKS4nOwogICAgICB0cnkgeyBjb25zdCBiID0gYXdhaXQgcmVzLmpzb24oKTsgbXNnID0gKGIgJiYgYi5lcnJvciAmJiBiLmVycm9yLm1lc3NhZ2UpIHx8IG1zZzsgfSBjYXRjaCAoZSkge30KICAgICAgY29uc3QgZXJyID0gbmV3IEVycm9yKG1zZyk7CiAgICAgIGVyci5zdGF0dXMgPSByZXMuc3RhdHVzOwogICAgICB0aHJvdyBlcnI7CiAgICB9CiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVzLmpzb24oKTsKICAgIGNvbnN0IHRleHQgPSAoYm9keSAmJiBib2R5LmNhbmRpZGF0ZXMgJiYgYm9keS5jYW5kaWRhdGVzWzBdICYmIGJvZHkuY2FuZGlkYXRlc1swXS5jb250ZW50ICYmIGJvZHkuY2FuZGlkYXRlc1swXS5jb250ZW50LnBhcnRzIHx8IFtdKQogICAgICAubWFwKChwKSA9PiBwLnRleHQgfHwgJycpLmpvaW4oJycpOwogICAgY29uc3QganNvbiA9IHN0cmlwSnNvbih0ZXh0KTsKICAgIGlmICghanNvbikgdGhyb3cgbmV3IEVycm9yKCdQcm92aWRlciByZXR1cm5lZCBubyBwYXJzYWJsZSBKU09OLicpOwogICAgcmV0dXJuIEpTT04ucGFyc2UoanNvbik7CiAgfQoKICAvLyBNYWluIGVudHJ5LiBSZXR1cm5zIHsgb2ssIGRhdGE/LCBlcnJvcj8gfS4KICBhc3luYyBmdW5jdGlvbiBleHRyYWN0UmVjZWlwdEZyb21JbWFnZShmaWxlLCBvcHRzKSB7CiAgICBvcHRzID0gb3B0cyB8fCB7fTsKICAgIGlmIChvcHRzLm1vY2spIHsKICAgICAgcmV0dXJuIHsgb2s6IHRydWUsIGRhdGE6IG5vcm1hbGl6ZShNT0NLKSB9OwogICAgfQogICAgY29uc3QgcHJvdmlkZXIgPSBvcHRzLnByb3ZpZGVyIHx8ICdnZW1pbmknOwogICAgaWYgKCFQUk9WSURFUlNbcHJvdmlkZXJdIHx8ICFQUk9WSURFUlNbcHJvdmlkZXJdLnN1cHBvcnRlZCkgewogICAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiBQUk9WSURFUlNbcHJvdmlkZXJdID8gUFJPVklERVJTW3Byb3ZpZGVyXS5yZWFzb24gOiAnVW5zdXBwb3J0ZWQgcHJvdmlkZXIuJyB9OwogICAgfQogICAgaWYgKCFvcHRzLmFwaUtleSkgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogJ05vIEFQSSBrZXkuIEFkZCB5b3VyIGtleSBpbiBBSSBzZXR0aW5ncy4nIH07CiAgICB0cnkgewogICAgICBjb25zdCByYXcgPSBwcm92aWRlciA9PT0gJ2dlbWluaScgPyBhd2FpdCBnZW1pbmlFeHRyYWN0KG9wdHMuYXBpS2V5LCBmaWxlKSA6IG51bGw7CiAgICAgIGNvbnN0IHYgPSB2YWxpZGF0ZUV4dHJhY3Rpb24ocmF3KTsKICAgICAgaWYgKCF2LnZhbGlkKSB7CiAgICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogJ0V4dHJhY3Rpb24gZGlkIG5vdCByZXR1cm4gdmFsaWQgZmllbGRzIChtaXNzaW5nOiAnICsgdi5lcnJvcnMuam9pbignLCAnKSArICcpLiBDaGVjayBpbWFnZSBxdWFsaXR5IGFuZCB0cnkgYWdhaW4uJyB9OwogICAgICB9CiAgICAgIHJldHVybiB7IG9rOiB0cnVlLCBkYXRhOiBub3JtYWxpemUodi5kYXRhKSB9OwogICAgfSBjYXRjaCAoZSkgewogICAgICByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiAoZSAmJiBlLm1lc3NhZ2UpIHx8ICdFeHRyYWN0aW9uIGZhaWxlZC4gQ2hlY2sgaW1hZ2UgcXVhbGl0eSBhbmQgdHJ5IGFnYWluLicgfTsKICAgIH0KICB9CgogIGZ1bmN0aW9uIG5vcm1hbGl6ZShyYXcpIHsKICAgIHJldHVybiB7CiAgICAgIG1lcmNoYW50OiByYXcubWVyY2hhbnQgfHwgJycsCiAgICAgIGRhdGVJU086IHJhdy5kYXRlIHx8ICcnLAogICAgICBhbW91bnRDZW50czogcmF3LmFtb3VudCA9PSBudWxsID8gbnVsbCA6IE1hdGgucm91bmQocmF3LmFtb3VudCAqIDEwMCksCiAgICAgIGN1cnJlbmN5OiByYXcuY3VycmVuY3kgfHwgJ1VTRCcsCiAgICAgIGNhdGVnb3J5OiByYXcuY2F0ZWdvcnkgfHwgJycsCiAgICAgIG5vdGU6IHJhdy5ub3RlIHx8ICcnLAogICAgICBzb3VyY2U6ICdhaScKICAgIH07CiAgfQoKICAvLyBUZXN0IGNvbm5lY3Rpb24gd2l0aCBhIG1pbmltYWwgcmVxdWVzdCAobmVnbGlnaWJsZSBjb3N0KS4gUmV0dXJucyB7IG9rLCBtZXNzYWdlIH0uCiAgYXN5bmMgZnVuY3Rpb24gdGVzdENvbm5lY3Rpb24ocHJvdmlkZXIsIGFwaUtleSkgewogICAgaWYgKHByb3ZpZGVyICE9PSAnZ2VtaW5pJykgcmV0dXJuIHsgb2s6IGZhbHNlLCBtZXNzYWdlOiAnTm90IHN1cHBvcnRlZCBpbiB0aGUgYnJvd3Nlci4nIH07CiAgICBpZiAoIWFwaUtleSkgcmV0dXJuIHsgb2s6IGZhbHNlLCBtZXNzYWdlOiAnRW50ZXIgYW4gQVBJIGtleSBmaXJzdC4nIH07CiAgICB0cnkgewogICAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaChHRU1JTklfVVJMLCB7CiAgICAgICAgbWV0aG9kOiAnUE9TVCcsCiAgICAgICAgaGVhZGVyczogeyAnY29udGVudC10eXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nLCAneC1nb29nLWFwaS1rZXknOiBhcGlLZXkgfSwKICAgICAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IGNvbnRlbnRzOiBbeyByb2xlOiAndXNlcicsIHBhcnRzOiBbeyB0ZXh0OiAncGluZycgfV0gfV0sIGdlbmVyYXRpb25Db25maWc6IHsgbWF4T3V0cHV0VG9rZW5zOiAxIH0gfSkKICAgICAgfSk7CiAgICAgIGlmIChyZXMub2spIHJldHVybiB7IG9rOiB0cnVlLCBtZXNzYWdlOiAnQ29ubmVjdGVkIOKAlCBrZXkgaXMgdmFsaWQuJyB9OwogICAgICBsZXQgbXNnID0gJ0tleSByZWplY3RlZCAoSFRUUCAnICsgcmVzLnN0YXR1cyArICcpLic7CiAgICAgIHRyeSB7IGNvbnN0IGIgPSBhd2FpdCByZXMuanNvbigpOyBtc2cgPSAoYiAmJiBiLmVycm9yICYmIGIuZXJyb3IubWVzc2FnZSkgfHwgbXNnOyB9IGNhdGNoIChlKSB7fQogICAgICByZXR1cm4geyBvazogZmFsc2UsIG1lc3NhZ2U6IG1zZyB9OwogICAgfSBjYXRjaCAoZSkgewogICAgICByZXR1cm4geyBvazogZmFsc2UsIG1lc3NhZ2U6ICdOZXR3b3JrIGVycm9yIOKAlCBjaGVjayB5b3VyIGNvbm5lY3Rpb24uJyB9OwogICAgfQogIH0KCiAgd2luZG93LlJTZXh0cmFjdCA9IHsgUFJPVklERVJTLCBNT0NLLCB2YWxpZGF0ZUV4dHJhY3Rpb24sIGV4dHJhY3RSZWNlaXB0RnJvbUltYWdlLCB0ZXN0Q29ubmVjdGlvbiwgQ0FURUdPUklFUyB9Owp9KSgpOwo=
+/* ReceiptSnap BYOK vision extraction (Phase 2).
+   Provider support is gated by browser CORS. Spike result (2026-12-09):
+   - Gemini: browser CORS supported (documented; Google AI Studio calls it from the browser).
+     Could not be machine-verified here due to local egress, so real-key end-to-end is a
+     user-side verification gate.
+   - OpenAI: api.openai.com does not send Access-Control-Allow-Origin (documented) -> not
+     browser-viable, excluded from v1. No proxy is used (proxy would make us a data relay).
+   - Anthropic: preflight CORS blocked from a browser origin (verified, no ACAO header) ->
+     excluded from v1.
+   Mock mode drives the prefill flow offline with a deterministic fixture. */
+(function () {
+  'use strict';
+
+  const CATEGORIES = ['Food', 'Travel', 'Software', 'Office', 'Utilities', 'Entertainment', 'Medical', 'Education', 'Transportation', 'Other'];
+
+  // Provider support matrix (v1). openai / anthropic are disabled for browser CORS reasons.
+  const PROVIDERS = {
+    gemini: { label: 'Gemini', supported: true, reason: '' },
+    openai: { label: 'OpenAI', supported: false, reason: 'OpenAI is not supported in the browser (no CORS). ReceiptSnap does not proxy — a proxy would turn us into a data relay.' },
+    anthropic: { label: 'Anthropic', supported: false, reason: 'Anthropic is not supported in the browser (CORS blocked). ReceiptSnap does not proxy — a proxy would turn us into a data relay.' }
+  };
+
+  const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
+
+  const PROMPT =
+    'You are a receipt data extractor. Analyze the receipt image and respond with JSON only. ' +
+    'Use this exact shape: {"merchant": string|null, "date": "YYYY-MM-DD"|null, "amount": number|null (2 decimals), ' +
+    '"currency": string (ISO 4217, default "USD"), "category": string|null (one of ' + CATEGORIES.join(', ') + '), "note": string|null}. ' +
+    'If a field is unreadable or absent, use null. Do not invent values. Return JSON only.';
+
+  // Deterministic mock matching design_g1_receiptsnap.md Appendix B.
+  const MOCK = {
+    merchant: 'Starbucks',
+    date: '2026-12-01',
+    amount: 4.75,
+    currency: 'USD',
+    category: 'Food',
+    note: null
+  };
+
+  function imageToBase64(file) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => {
+        const s = String(reader.result || '');
+        const m = s.match(/^data:([^;]+);base64,(.*)$/s);
+        if (!m) { reject(new Error('Could not read image file.')); return; }
+        resolve({ mimeType: m[1], data: m[2] });
+      };
+      reader.onerror = () => reject(reader.error || new Error('Could not read image file.'));
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function stripJson(text) {
+    const m = String(text || '').match(/\{[\s\S]*\}/);
+    return m ? m[0] : '';
+  }
+
+  // Schema validation: returns { valid, errors, data }. Amount must be a finite 2-decimal number.
+  function validateExtraction(obj, categories) {
+    const cats = categories || CATEGORIES;
+    const errors = [];
+    const data = {
+      merchant: obj && typeof obj.merchant === 'string' ? obj.merchant : (obj && obj.merchant == null ? null : (obj && typeof obj.merchant === 'string' ? obj.merchant : null)),
+      date: obj && typeof obj.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(obj.date) ? obj.date : null,
+      amount: obj && typeof obj.amount === 'number' && isFinite(obj.amount) ? obj.amount : null,
+      currency: obj && typeof obj.currency === 'string' ? obj.currency : 'USD',
+      category: obj && typeof obj.category === 'string' && cats.includes(obj.category) ? obj.category : null,
+      note: obj && typeof obj.note === 'string' ? obj.note : (obj && obj.note == null ? '' : String((obj && obj.note) || ''))
+    };
+    if (obj && obj.merchant == null) errors.push('merchant');
+    if (obj && obj.date == null) errors.push('date');
+    if (data.amount === null || !(Math.abs(Math.round(data.amount * 100) - data.amount * 100) < 1e-9)) errors.push('amount');
+    if (!cats.includes(data.category)) errors.push('category');
+    return { valid: errors.length === 0, errors, data };
+  }
+
+  async function geminiExtract(apiKey, file) {
+    const img = await imageToBase64(file);
+    const res = await fetch(GEMINI_URL, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
+      body: JSON.stringify({
+        contents: [{
+          role: 'user',
+          parts: [
+            { text: PROMPT },
+            { inline_data: { mimeType: img.mimeType, data: img.data } }
+          ]
+        }],
+        generationConfig: { temperature: 0 }
+      })
+    });
+    if (!res.ok) {
+      let msg = 'Request failed (HTTP ' + res.status + ').';
+      try { const b = await res.json(); msg = (b && b.error && b.error.message) || msg; } catch (e) {}
+      const err = new Error(msg);
+      err.status = res.status;
+      throw err;
+    }
+    const body = await res.json();
+    const text = (body && body.candidates && body.candidates[0] && body.candidates[0].content && body.candidates[0].content.parts || [])
+      .map((p) => p.text || '').join('');
+    const json = stripJson(text);
+    if (!json) throw new Error('Provider returned no parsable JSON.');
+    return JSON.parse(json);
+  }
+
+  // Main entry. Returns { ok, data?, error? }.
+  async function extractReceiptFromImage(file, opts) {
+    opts = opts || {};
+    if (opts.mock) {
+      return { ok: true, data: normalize(MOCK) };
+    }
+    const provider = opts.provider || 'gemini';
+    if (!PROVIDERS[provider] || !PROVIDERS[provider].supported) {
+      return { ok: false, error: PROVIDERS[provider] ? PROVIDERS[provider].reason : 'Unsupported provider.' };
+    }
+    if (!opts.apiKey) return { ok: false, error: 'No API key. Add your key in AI settings.' };
+    try {
+      const raw = provider === 'gemini' ? await geminiExtract(opts.apiKey, file) : null;
+      const v = validateExtraction(raw);
+      if (!v.valid) {
+        return { ok: false, error: 'Extraction did not return valid fields (missing: ' + v.errors.join(', ') + '). Check image quality and try again.' };
+      }
+      return { ok: true, data: normalize(v.data) };
+    } catch (e) {
+      return { ok: false, error: (e && e.message) || 'Extraction failed. Check image quality and try again.' };
+    }
+  }
+
+  function normalize(raw) {
+    return {
+      merchant: raw.merchant || '',
+      dateISO: raw.date || '',
+      amountCents: raw.amount == null ? null : Math.round(raw.amount * 100),
+      currency: raw.currency || 'USD',
+      category: raw.category || '',
+      note: raw.note || '',
+      source: 'ai'
+    };
+  }
+
+  // Test connection with a minimal request (negligible cost). Returns { ok, message }.
+  async function testConnection(provider, apiKey) {
+    if (provider !== 'gemini') return { ok: false, message: 'Not supported in the browser.' };
+    if (!apiKey) return { ok: false, message: 'Enter an API key first.' };
+    try {
+      const res = await fetch(GEMINI_URL, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
+        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: 'ping' }] }], generationConfig: { maxOutputTokens: 1 } })
+      });
+      if (res.ok) return { ok: true, message: 'Connected — key is valid.' };
+      let msg = 'Key rejected (HTTP ' + res.status + ').';
+      try { const b = await res.json(); msg = (b && b.error && b.error.message) || msg; } catch (e) {}
+      return { ok: false, message: msg };
+    } catch (e) {
+      return { ok: false, message: 'Network error — check your connection.' };
+    }
+  }
+
+  window.RSextract = { PROVIDERS, MOCK, validateExtraction, extractReceiptFromImage, testConnection, CATEGORIES };
+})();
