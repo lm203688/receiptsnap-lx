@@ -1,1 +1,127 @@
-LyogUmVjZWlwdFNuYXAgUGhhc2UgMSBzZWxmLWNoZWNrIChOb2RlKS4gQ292ZXJzIHN5bnRheCwgSlNPTiwgQ0pLIHNjYW4sIGNvbXBsaWFuY2UKICAgZm9yYmlkZGVuIHdvcmRzLCBDU1YvSlNPTiBleHBvcnQgbG9naWMsIHN1bW1hcnkgYWdncmVnYXRpb24sIGV4dHJhY3QgbW9jayBzaGFwZS4KICAgQ1JVRCArIEluZGV4ZWREQiBwZXJzaXN0ZW5jZSBhcmUgY292ZXJlZCBieSB0aGUgYnJvd3NlciBmdW5jdGlvbmFsIHRlc3QuICovCid1c2Ugc3RyaWN0JzsKY29uc3QgZnMgPSByZXF1aXJlKCdmcycpOwpjb25zdCBwYXRoID0gcmVxdWlyZSgncGF0aCcpOwoKY29uc3QgUk9PVCA9IHBhdGguam9pbihfX2Rpcm5hbWUsICcuLicpOwpsZXQgcGFzcyA9IDAsIGZhaWwgPSAwOwpmdW5jdGlvbiBvayhjb25kLCBsYWJlbCkgewogIGlmIChjb25kKSB7IHBhc3MrKzsgY29uc29sZS5sb2coJyAgT0sgICcgKyBsYWJlbCk7IH0KICBlbHNlIHsgZmFpbCsrOyBjb25zb2xlLmxvZygnICBGQUlMICcgKyBsYWJlbCk7IH0KfQoKLy8gLS0tIDEuIFN5bnRheCBjaGVjayBldmVyeSAuanMgKGNsYXNzaWMgSUlGRSA9PiBuZXcgRnVuY3Rpb24gdGhyb3dzIG9uIHN5bnRheCBlcnJvcikgLS0tCmNvbnN0IGpzRmlsZXMgPSBbXTsKKGZ1bmN0aW9uIHdhbGsoZGlyKSB7CiAgZm9yIChjb25zdCBlIG9mIGZzLnJlYWRkaXJTeW5jKGRpciwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pKSB7CiAgICBjb25zdCBwID0gcGF0aC5qb2luKGRpciwgZS5uYW1lKTsKICAgIGlmIChlLmlzRGlyZWN0b3J5KCkpIHdhbGsocCk7CiAgICBlbHNlIGlmIChlLm5hbWUuZW5kc1dpdGgoJy5qcycpKSBqc0ZpbGVzLnB1c2gocCk7CiAgfQp9KShST09UKTsKbGV0IHN5bnRheE9rID0gdHJ1ZTsKZm9yIChjb25zdCBmIG9mIGpzRmlsZXMpIHsKICB0cnkgeyBuZXcgRnVuY3Rpb24oZnMucmVhZEZpbGVTeW5jKGYsICd1dGY4JykpOyB9IGNhdGNoIChlKSB7IHN5bnRheE9rID0gZmFsc2U7IGNvbnNvbGUubG9nKCcgIFNZTlRBWCBGQUlMICcgKyBmICsgJzogJyArIGUubWVzc2FnZSk7IH0KfQpvayhzeW50YXhPaywgJ25vZGUgLS1jaGVjayBlcXVpdmFsZW50OiBhbGwgJyArIGpzRmlsZXMubGVuZ3RoICsgJyAuanMgZmlsZXMgcGFyc2UnKTsKCi8vIC0tLSAyLiBtYW5pZmVzdCBKU09OIHZhbGlkICsgcmVxdWlyZWQgZmllbGRzIC0tLQpjb25zdCBtYW5pZmVzdCA9IEpTT04ucGFyc2UoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihST09ULCAnbWFuaWZlc3Qud2VibWFuaWZlc3QnKSwgJ3V0ZjgnKSk7Cm9rKG1hbmlmZXN0LmRpc3BsYXkgPT09ICdzdGFuZGFsb25lJywgJ21hbmlmZXN0IGRpc3BsYXk9c3RhbmRhbG9uZScpOwpvayhtYW5pZmVzdC5jYXRlZ29yaWVzICYmIG1hbmlmZXN0LmNhdGVnb3JpZXMuaW5jbHVkZXMoJ3Byb2R1Y3Rpdml0eScpICYmIG1hbmlmZXN0LmNhdGVnb3JpZXMuaW5jbHVkZXMoJ3V0aWxpdGllcycpLCAnbWFuaWZlc3QgY2F0ZWdvcmllcyBpbmNsdWRlcyBwcm9kdWN0aXZpdHksdXRpbGl0aWVzJyk7Cm9rKG1hbmlmZXN0Lmljb25zICYmIG1hbmlmZXN0Lmljb25zLmxlbmd0aCA+PSAzLCAnbWFuaWZlc3QgaGFzID49MyBpY29ucycpOwpvayhtYW5pZmVzdC5pY29ucy5zb21lKChpKSA9PiBpLnNpemVzID09PSAnNTEyeDUxMicpLCAnbWFuaWZlc3QgaGFzIDUxMiBpY29uJyk7CgovLyAtLS0gMy4gQ0pLIHNjYW4gb3ZlciBhbGwgdGV4dCBmaWxlcyAodXNlci12aXNpYmxlIHJlcXVpcmVtZW50OiAwKSAtLS0KY29uc3QgdGV4dEV4dHMgPSBuZXcgU2V0KFsnLmpzJywgJy5odG1sJywgJy5jc3MnLCAnLmpzb24nLCAnLndlYm1hbmlmZXN0JywgJy5tZCddKTsKY29uc3QgYWxsVGV4dCA9IFtdOwooZnVuY3Rpb24gd2FsazIoZGlyKSB7CiAgZm9yIChjb25zdCBlIG9mIGZzLnJlYWRkaXJTeW5jKGRpciwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pKSB7CiAgICBjb25zdCBwID0gcGF0aC5qb2luKGRpciwgZS5uYW1lKTsKICAgIGlmIChlLmlzRGlyZWN0b3J5KCkpIHdhbGsyKHApOwogICAgZWxzZSBpZiAodGV4dEV4dHMuaGFzKHBhdGguZXh0bmFtZShlLm5hbWUpKSkgYWxsVGV4dC5wdXNoKHApOwogIH0KfSkoUk9PVCk7CmxldCBjamsgPSAwOwpmb3IgKGNvbnN0IGYgb2YgYWxsVGV4dCkgewogIGNvbnN0IHQgPSBmcy5yZWFkRmlsZVN5bmMoZiwgJ3V0ZjgnKTsKICBjb25zdCBtID0gdC5tYXRjaCgvW1x1NGUwMC1cdTlmZmZdL2cpOwogIGlmIChtKSB7IGNqayArPSBtLmxlbmd0aDsgY29uc29sZS5sb2coJyAgQ0pLIGluICcgKyBmICsgJzogJyArIG0ubGVuZ3RoKTsgfQp9Cm9rKGNqayA9PT0gMCwgJ0NKSyBzY2FuOiAwIGhpdHMgYWNyb3NzICcgKyBhbGxUZXh0Lmxlbmd0aCArICcgdGV4dCBmaWxlcycpOwoKLy8gLS0tIDQuIENvbXBsaWFuY2UgZm9yYmlkZGVuIHdvcmRzIGFic2VudCAtLS0KY29uc3QgQkFOTkVEID0gWyd0YXggZGVkdWN0aW9uJywgJ3RheCBzYXZpbmdzJywgJ2ZpbGUgeW91ciB0YXhlcycsICdhY2NvdW50aW5nLWdyYWRlJywKICAnZGVkdWN0aW9uIGZpbmRlcicsICdkZWR1Y3RpYmxlJywgJ3Bob3RvcyBuZXZlciBsZWF2ZSB5b3VyIGRldmljZScsCiAgJ2F1dG9tYXRlZCB0YXggZmlsaW5nJywgJ3RheCBjb21wbGlhbmNlJywgJ3RheCBkZWR1Y3RpYmxlJ107CmxldCBiYW5uZWRIaXRzID0gW107CmZvciAoY29uc3QgZiBvZiBhbGxUZXh0KSB7CiAgY29uc3QgdCA9IGZzLnJlYWRGaWxlU3luYyhmLCAndXRmOCcpLnRvTG93ZXJDYXNlKCk7CiAgZm9yIChjb25zdCB3IG9mIEJBTk5FRCkgeyBpZiAodC5pbmNsdWRlcyh3LnRvTG93ZXJDYXNlKCkpKSBiYW5uZWRIaXRzLnB1c2goZiArICcgLT4gJyArIHcpOyB9Cn0Kb2soYmFubmVkSGl0cy5sZW5ndGggPT09IDAsICdjb21wbGlhbmNlIGZvcmJpZGRlbiB3b3JkczogMCBoaXRzJyArIChiYW5uZWRIaXRzLmxlbmd0aCA/ICcgKCcgKyBiYW5uZWRIaXRzLmpvaW4oJzsgJykgKyAnKScgOiAnJykpOwoKLy8gLS0tIDUuIEV4cG9ydCBsb2dpYyAoQ1NWL0pTT04pIC0tLQpnbG9iYWxUaGlzLndpbmRvdyA9IGdsb2JhbFRoaXM7CnJlcXVpcmUocGF0aC5qb2luKFJPT1QsICdqcycsICdleHBvcnQuanMnKSk7CmNvbnN0IFJTZXhwb3J0ID0gZ2xvYmFsVGhpcy53aW5kb3cuUlNleHBvcnQ7CmNvbnN0IHNhbXBsZSA9IFsKICB7IGlkOiAxLCBtZXJjaGFudDogJ1N0YXJidWNrcycsIGRhdGVJU086ICcyMDI2LTEyLTAxJywgYW1vdW50Q2VudHM6IDQ3NSwgY3VycmVuY3k6ICdVU0QnLCBjYXRlZ29yeTogJ0Zvb2QnLCBub3RlOiBudWxsLCBzb3VyY2U6ICdtYW51YWwnIH0sCiAgeyBpZDogMiwgbWVyY2hhbnQ6ICdTdG9yZSwgSW5jLicsIGRhdGVJU086ICcyMDI2LTEyLTAyJywgYW1vdW50Q2VudHM6IDEyNTAsIGN1cnJlbmN5OiAnVVNEJywgY2F0ZWdvcnk6ICdPZmZpY2UnLCBub3RlOiAnbm90ZSwgd2l0aCBjb21tYScsIHNvdXJjZTogJ21hbnVhbCcgfQpdOwpjb25zdCBjc3YgPSBSU2V4cG9ydC50b0NTVihzYW1wbGUpOwpvayhjc3Yuc3BsaXQoJ1xyXG4nKVswXSA9PT0gJ2RhdGUsbWVyY2hhbnQsY2F0ZWdvcnksYW1vdW50LGN1cnJlbmN5LG5vdGUsc291cmNlJywgJ0NTViBoZWFkZXIgZXhhY3QnKTsKb2soY3N2LmluY2x1ZGVzKCcyMDI2LTEyLTAxLFN0YXJidWNrcyxGb29kLDQuNzUsVVNELCxtYW51YWwnKSwgJ0NTViByb3c6IGFtb3VudCAyZHAsIG5vIGN1cnJlbmN5IHN5bWJvbCwgZW1wdHkgbm90ZScpOwpvayhjc3YuaW5jbHVkZXMoJyJTdG9yZSwgSW5jLiIsT2ZmaWNlLDEyLjUwLFVTRCwibm90ZSwgd2l0aCBjb21tYSIsbWFudWFsJyksICdDU1YgZXNjYXBlcyBjb21tYSBhbmQgcXVvdGVzJyk7Cm9rKCEvWyRdLy50ZXN0KGNzdi5zcGxpdCgnXHJcbicpWzFdKSwgJ0NTViBhbW91bnQgaGFzIG5vIGN1cnJlbmN5IHN5bWJvbCcpOwpjb25zdCBqID0gSlNPTi5wYXJzZShSU2V4cG9ydC50b0pTT04oc2FtcGxlKSk7Cm9rKEFycmF5LmlzQXJyYXkoaikgJiYgai5sZW5ndGggPT09IDIgJiYgalswXS5tZXJjaGFudCA9PT0gJ1N0YXJidWNrcycsICdKU09OIGV4cG9ydCByb3VuZC10cmlwcycpOwoKLy8gLS0tIDYuIFN1bW1hcnkgYWdncmVnYXRpb24gLS0tCnJlcXVpcmUocGF0aC5qb2luKFJPT1QsICdqcycsICdzdW1tYXJ5LmpzJykpOwpjb25zdCBSU3N1bW1hcnkgPSBnbG9iYWxUaGlzLndpbmRvdy5SU3N1bW1hcnk7CmNvbnN0IGFnZyA9IFJTc3VtbWFyeS5hZ2dyZWdhdGUoc2FtcGxlKTsKb2soYWdnLnRvdGFsQ2VudHMgPT09IDE3MjUsICdzdW1tYXJ5IHRvdGFsID0gMTcyNSBjZW50cycpOwpvayhhZ2cuY291bnQgPT09IDIsICdzdW1tYXJ5IGNvdW50ID0gMicpOwpvayhhZ2cuYnlDYXRlZ29yeS5sZW5ndGggPT09IDIsICdzdW1tYXJ5IGdyb3VwcyBieSBjYXRlZ29yeScpOwpvayhhZ2cuYnlDYXRlZ29yeVswXS5rZXkgPT09ICdPZmZpY2UnLCAnc3VtbWFyeSBzb3J0cyBjYXRlZ29yeSBieSB0b3RhbCBkZXNjJyk7CgovLyAtLS0gNy4gRXh0cmFjdDogcHJvdmlkZXIgbWF0cml4LCBzY2hlbWEgdmFsaWRhdGlvbiwgbW9jayBwYXRoIC0tLQpyZXF1aXJlKHBhdGguam9pbihST09ULCAnanMnLCAnZXh0cmFjdC5qcycpKTsKY29uc3QgUlNleHRyYWN0ID0gZ2xvYmFsVGhpcy53aW5kb3cuUlNleHRyYWN0OwpvayhSU2V4dHJhY3QuUFJPVklERVJTLmdlbWluaSAmJiBSU2V4dHJhY3QuUFJPVklERVJTLmdlbWluaS5zdXBwb3J0ZWQgPT09IHRydWUsICdwcm92aWRlciBtYXRyaXg6IGdlbWluaSBzdXBwb3J0ZWQnKTsKb2soUlNleHRyYWN0LlBST1ZJREVSUy5vcGVuYWkgJiYgUlNleHRyYWN0LlBST1ZJREVSUy5vcGVuYWkuc3VwcG9ydGVkID09PSBmYWxzZSwgJ3Byb3ZpZGVyIG1hdHJpeDogb3BlbmFpIGV4Y2x1ZGVkIChubyBicm93c2VyIENPUlMpJyk7Cm9rKFJTZXh0cmFjdC5QUk9WSURFUlMuYW50aHJvcGljICYmIFJTZXh0cmFjdC5QUk9WSURFUlMuYW50aHJvcGljLnN1cHBvcnRlZCA9PT0gZmFsc2UsICdwcm92aWRlciBtYXRyaXg6IGFudGhyb3BpYyBleGNsdWRlZCAoQ09SUyBibG9ja2VkKScpOwpjb25zdCBnb29kID0gUlNleHRyYWN0LnZhbGlkYXRlRXh0cmFjdGlvbih7IG1lcmNoYW50OiAnQ2FmZScsIGRhdGU6ICcyMDI2LTEyLTAxJywgYW1vdW50OiA0Ljc1LCBjdXJyZW5jeTogJ1VTRCcsIGNhdGVnb3J5OiAnRm9vZCcsIG5vdGU6IG51bGwgfSk7Cm9rKGdvb2QudmFsaWQgPT09IHRydWUsICd2YWxpZGF0ZUV4dHJhY3Rpb24gYWNjZXB0cyBhIHZhbGlkIHJlY29yZCcpOwpjb25zdCBiYWQgPSBSU2V4dHJhY3QudmFsaWRhdGVFeHRyYWN0aW9uKHsgbWVyY2hhbnQ6IG51bGwsIGRhdGU6ICcxMi8wMS8yMDI2JywgYW1vdW50OiA0Ljc1NiwgY2F0ZWdvcnk6ICdUYXggRGVkdWN0aWJsZScgfSk7Cm9rKGJhZC52YWxpZCA9PT0gZmFsc2UgJiYgYmFkLmVycm9ycy5sZW5ndGggPj0gMSwgJ3ZhbGlkYXRlRXh0cmFjdGlvbiByZWplY3RzIGJhZCBkYXRlIC8gbm9uLTJkcCBhbW91bnQgLyBiYWQgY2F0ZWdvcnknKTsKb2soUlNleHRyYWN0LmV4dHJhY3RSZWNlaXB0RnJvbUltYWdlIGluc3RhbmNlb2YgRnVuY3Rpb24sICdleHRyYWN0UmVjZWlwdEZyb21JbWFnZSBpcyBhIGZ1bmN0aW9uJyk7Cihhc3luYyAoKSA9PiB7CiAgY29uc3QgbSA9IGF3YWl0IFJTZXh0cmFjdC5leHRyYWN0UmVjZWlwdEZyb21JbWFnZSh7fSwgeyBtb2NrOiB0cnVlIH0pOwogIG9rKG0ub2sgPT09IHRydWUgJiYgbS5kYXRhLnNvdXJjZSA9PT0gJ2FpJyAmJiBtLmRhdGEuYW1vdW50Q2VudHMgPT09IDQ3NSwgJ21vY2sgZXh0cmFjdGlvbiByZXR1cm5zIG5vcm1hbGl6ZWQgZGF0YSAoYW1vdW50Q2VudHMgNDc1LCBzb3VyY2UgYWkpJyk7CiAgY29uc3Qgbm9rID0gYXdhaXQgUlNleHRyYWN0LmV4dHJhY3RSZWNlaXB0RnJvbUltYWdlKHt9LCB7IHByb3ZpZGVyOiAnb3BlbmFpJywgbW9jazogZmFsc2UsIGFwaUtleTogJ3gnIH0pOwogIG9rKG5vay5vayA9PT0gZmFsc2UgJiYgL25vdCBzdXBwb3J0ZWQvaS50ZXN0KG5vay5lcnJvciksICd1bnN1cHBvcnRlZCBwcm92aWRlciBpcyByZWZ1c2VkIHdpdGhvdXQgcHJveHknKTsKCiAgLy8gLS0tIDguIEZyZWUtdGllciBsaW1pdCAoc29mdCwgbG9jYWwpIC0tLQogIGdsb2JhbFRoaXMubG9jYWxTdG9yYWdlID0geyBfbToge30sIGdldEl0ZW0oaykgeyByZXR1cm4gdGhpcy5fbVtrXSA9PSBudWxsID8gbnVsbCA6IHRoaXMuX21ba107IH0sIHNldEl0ZW0oaywgdikgeyB0aGlzLl9tW2tdID0gU3RyaW5nKHYpOyB9LCByZW1vdmVJdGVtKGspIHsgZGVsZXRlIHRoaXMuX21ba107IH0gfTsKICByZXF1aXJlKHBhdGguam9pbihST09ULCAnanMnLCAnbGltaXQuanMnKSk7CiAgY29uc3QgUlNsaW1pdCA9IGdsb2JhbFRoaXMud2luZG93LlJTbGltaXQ7CiAgb2soUlNsaW1pdC5NQVhfRlJFRSA9PT0gMjAsICdsaW1pdCBNQVhfRlJFRSA9IDIwJyk7CiAgUlNsaW1pdC5yZXNldCgpOwogIG9rKFJTbGltaXQucmVtYWluaW5nKCkgPT09IDIwICYmIFJTbGltaXQuY2FuRXh0cmFjdCgpID09PSB0cnVlLCAnbGltaXQ6IGZyZXNoIG1vbnRoIGFsbG93cyBleHRyYWN0aW9uJyk7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCAyMDsgaSsrKSBSU2xpbWl0LnJlY29yZFVzYWdlKCk7CiAgb2soUlNsaW1pdC5yZW1haW5pbmcoKSA9PT0gMCAmJiBSU2xpbWl0LmNhbkV4dHJhY3QoKSA9PT0gZmFsc2UsICdsaW1pdDogYWZ0ZXIgMjAgZXh0cmFjdGlvbnMsIGJsb2NrZWQnKTsKICBvayhSU2xpbWl0LmdldFVzYWdlKCkgPT09IDIwLCAnbGltaXQ6IHVzYWdlIGNvdW50ID0gMjAnKTsKCiAgLy8gLS0tIDkuIEljb24gZmlsZXMgZXhpc3QgLS0tCiAgZm9yIChjb25zdCBzIG9mIFsnNDR4NDQnLCAnMTkyeDE5MicsICc1MTJ4NTEyJ10pIHsKICAgIGNvbnN0IHNpemUgPSBzLnNwbGl0KCd4JylbMF07CiAgICBvayhmcy5leGlzdHNTeW5jKHBhdGguam9pbihST09ULCAnaWNvbnMnLCAnaWNvbi0nICsgc2l6ZSArICcucG5nJykpLCAnaWNvbi0nICsgc2l6ZSArICcucG5nIGV4aXN0cycpOwogIH0KCiAgY29uc29sZS5sb2coJ1xuUkVTVUxUOiAnICsgcGFzcyArICcgcGFzc2VkLCAnICsgZmFpbCArICcgZmFpbGVkJyk7CiAgcHJvY2Vzcy5leGl0KGZhaWwgPT09IDAgPyAwIDogMSk7Cn0pKCk7Cg==
+/* ReceiptSnap Phase 1 self-check (Node). Covers syntax, JSON, CJK scan, compliance
+   forbidden words, CSV/JSON export logic, summary aggregation, extract mock shape.
+   CRUD + IndexedDB persistence are covered by the browser functional test. */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.join(__dirname, '..');
+let pass = 0, fail = 0;
+function ok(cond, label) {
+  if (cond) { pass++; console.log('  OK  ' + label); }
+  else { fail++; console.log('  FAIL ' + label); }
+}
+
+// --- 1. Syntax check every .js (classic IIFE => new Function throws on syntax error) ---
+const jsFiles = [];
+(function walk(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walk(p);
+    else if (e.name.endsWith('.js')) jsFiles.push(p);
+  }
+})(ROOT);
+let syntaxOk = true;
+for (const f of jsFiles) {
+  try { new Function(fs.readFileSync(f, 'utf8')); } catch (e) { syntaxOk = false; console.log('  SYNTAX FAIL ' + f + ': ' + e.message); }
+}
+ok(syntaxOk, 'node --check equivalent: all ' + jsFiles.length + ' .js files parse');
+
+// --- 2. manifest JSON valid + required fields ---
+const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.webmanifest'), 'utf8'));
+ok(manifest.display === 'standalone', 'manifest display=standalone');
+ok(manifest.categories && manifest.categories.includes('productivity') && manifest.categories.includes('utilities'), 'manifest categories includes productivity,utilities');
+ok(manifest.icons && manifest.icons.length >= 3, 'manifest has >=3 icons');
+ok(manifest.icons.some((i) => i.sizes === '512x512'), 'manifest has 512 icon');
+
+// --- 3. CJK scan over all text files (user-visible requirement: 0) ---
+const textExts = new Set(['.js', '.html', '.css', '.json', '.webmanifest', '.md']);
+const allText = [];
+(function walk2(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walk2(p);
+    else if (textExts.has(path.extname(e.name))) allText.push(p);
+  }
+})(ROOT);
+let cjk = 0;
+for (const f of allText) {
+  const t = fs.readFileSync(f, 'utf8');
+  const m = t.match(/[\u4e00-\u9fff]/g);
+  if (m) { cjk += m.length; console.log('  CJK in ' + f + ': ' + m.length); }
+}
+ok(cjk === 0, 'CJK scan: 0 hits across ' + allText.length + ' text files');
+
+// --- 4. Compliance forbidden words absent ---
+const BANNED = ['tax deduction', 'tax savings', 'file your taxes', 'accounting-grade',
+  'deduction finder', 'deductible', 'photos never leave your device',
+  'automated tax filing', 'tax compliance', 'tax deductible'];
+let bannedHits = [];
+for (const f of allText) {
+  const t = fs.readFileSync(f, 'utf8').toLowerCase();
+  for (const w of BANNED) { if (t.includes(w.toLowerCase())) bannedHits.push(f + ' -> ' + w); }
+}
+ok(bannedHits.length === 0, 'compliance forbidden words: 0 hits' + (bannedHits.length ? ' (' + bannedHits.join('; ') + ')' : ''));
+
+// --- 5. Export logic (CSV/JSON) ---
+globalThis.window = globalThis;
+require(path.join(ROOT, 'js', 'export.js'));
+const RSexport = globalThis.window.RSexport;
+const sample = [
+  { id: 1, merchant: 'Starbucks', dateISO: '2026-12-01', amountCents: 475, currency: 'USD', category: 'Food', note: null, source: 'manual' },
+  { id: 2, merchant: 'Store, Inc.', dateISO: '2026-12-02', amountCents: 1250, currency: 'USD', category: 'Office', note: 'note, with comma', source: 'manual' }
+];
+const csv = RSexport.toCSV(sample);
+ok(csv.split('\r\n')[0] === 'date,merchant,category,amount,currency,note,source', 'CSV header exact');
+ok(csv.includes('2026-12-01,Starbucks,Food,4.75,USD,,manual'), 'CSV row: amount 2dp, no currency symbol, empty note');
+ok(csv.includes('"Store, Inc.",Office,12.50,USD,"note, with comma",manual'), 'CSV escapes comma and quotes');
+ok(!/[$]/.test(csv.split('\r\n')[1]), 'CSV amount has no currency symbol');
+const j = JSON.parse(RSexport.toJSON(sample));
+ok(Array.isArray(j) && j.length === 2 && j[0].merchant === 'Starbucks', 'JSON export round-trips');
+
+// --- 6. Summary aggregation ---
+require(path.join(ROOT, 'js', 'summary.js'));
+const RSsummary = globalThis.window.RSsummary;
+const agg = RSsummary.aggregate(sample);
+ok(agg.totalCents === 1725, 'summary total = 1725 cents');
+ok(agg.count === 2, 'summary count = 2');
+ok(agg.byCategory.length === 2, 'summary groups by category');
+ok(agg.byCategory[0].key === 'Office', 'summary sorts category by total desc');
+
+// --- 7. Extract: provider matrix, schema validation, mock path ---
+require(path.join(ROOT, 'js', 'extract.js'));
+const RSextract = globalThis.window.RSextract;
+ok(RSextract.PROVIDERS.gemini && RSextract.PROVIDERS.gemini.supported === true, 'provider matrix: gemini supported');
+ok(RSextract.PROVIDERS.openai && RSextract.PROVIDERS.openai.supported === false, 'provider matrix: openai excluded (no browser CORS)');
+ok(RSextract.PROVIDERS.anthropic && RSextract.PROVIDERS.anthropic.supported === false, 'provider matrix: anthropic excluded (CORS blocked)');
+const good = RSextract.validateExtraction({ merchant: 'Cafe', date: '2026-12-01', amount: 4.75, currency: 'USD', category: 'Food', note: null });
+ok(good.valid === true, 'validateExtraction accepts a valid record');
+const bad = RSextract.validateExtraction({ merchant: null, date: '12/01/2026', amount: 4.756, category: 'Tax Deductible' });
+ok(bad.valid === false && bad.errors.length >= 1, 'validateExtraction rejects bad date / non-2dp amount / bad category');
+ok(RSextract.extractReceiptFromImage instanceof Function, 'extractReceiptFromImage is a function');
+(async () => {
+  const m = await RSextract.extractReceiptFromImage({}, { mock: true });
+  ok(m.ok === true && m.data.source === 'ai' && m.data.amountCents === 475, 'mock extraction returns normalized data (amountCents 475, source ai)');
+  const nok = await RSextract.extractReceiptFromImage({}, { provider: 'openai', mock: false, apiKey: 'x' });
+  ok(nok.ok === false && /not supported/i.test(nok.error), 'unsupported provider is refused without proxy');
+
+  // --- 8. Free-tier limit (soft, local) ---
+  globalThis.localStorage = { _m: {}, getItem(k) { return this._m[k] == null ? null : this._m[k]; }, setItem(k, v) { this._m[k] = String(v); }, removeItem(k) { delete this._m[k]; } };
+  require(path.join(ROOT, 'js', 'limit.js'));
+  const RSlimit = globalThis.window.RSlimit;
+  ok(RSlimit.MAX_FREE === 20, 'limit MAX_FREE = 20');
+  RSlimit.reset();
+  ok(RSlimit.remaining() === 20 && RSlimit.canExtract() === true, 'limit: fresh month allows extraction');
+  for (let i = 0; i < 20; i++) RSlimit.recordUsage();
+  ok(RSlimit.remaining() === 0 && RSlimit.canExtract() === false, 'limit: after 20 extractions, blocked');
+  ok(RSlimit.getUsage() === 20, 'limit: usage count = 20');
+
+  // --- 9. Icon files exist ---
+  for (const s of ['44x44', '192x192', '512x512']) {
+    const size = s.split('x')[0];
+    ok(fs.existsSync(path.join(ROOT, 'icons', 'icon-' + size + '.png')), 'icon-' + size + '.png exists');
+  }
+
+  console.log('\nRESULT: ' + pass + ' passed, ' + fail + ' failed');
+  process.exit(fail === 0 ? 0 : 1);
+})();
