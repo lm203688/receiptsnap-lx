@@ -1,1 +1,64 @@
-LyogUmVjZWlwdFNuYXAgc3VtbWFyeSBhZ2dyZWdhdGlvbnMuIFB1cmUgZnVuY3Rpb25zLCBubyBzdG9yYWdlIGFjY2Vzcy4gKi8KKGZ1bmN0aW9uICgpIHsKICAndXNlIHN0cmljdCc7CgogIGZ1bmN0aW9uIHN0YXJ0T2ZXZWVrKGQpIHsKICAgIGNvbnN0IHggPSBuZXcgRGF0ZShkKTsKICAgIGNvbnN0IGRheSA9ICh4LmdldERheSgpICsgNikgJSA3OyAvLyBNb25kYXkgPSAwCiAgICB4LnNldERhdGUoeC5nZXREYXRlKCkgLSBkYXkpOwogICAgeC5zZXRIb3VycygwLCAwLCAwLCAwKTsKICAgIHJldHVybiB4OwogIH0KCiAgZnVuY3Rpb24gc3RhcnRPZk1vbnRoKGQpIHsKICAgIGNvbnN0IHggPSBuZXcgRGF0ZShkKTsKICAgIHguc2V0RGF0ZSgxKTsKICAgIHguc2V0SG91cnMoMCwgMCwgMCwgMCk7CiAgICByZXR1cm4geDsKICB9CgogIGZ1bmN0aW9uIG5leHREYXkoeCkgewogICAgY29uc3QgeSA9IG5ldyBEYXRlKHgpOwogICAgeS5zZXREYXRlKHkuZ2V0RGF0ZSgpICsgMSk7CiAgICByZXR1cm4geTsKICB9CgogIGZ1bmN0aW9uIGluUmFuZ2UocmVjZWlwdHMsIHN0YXJ0LCBlbmQpIHsKICAgIGNvbnN0IHMgPSBzdGFydC5nZXRUaW1lKCk7CiAgICBjb25zdCBlID0gZW5kLmdldFRpbWUoKTsKICAgIHJldHVybiByZWNlaXB0cy5maWx0ZXIoKHIpID0+IHsKICAgICAgY29uc3QgdCA9IG5ldyBEYXRlKHIuZGF0ZUlTTykuZ2V0VGltZSgpOwogICAgICByZXR1cm4gdCA+PSBzICYmIHQgPCBlOwogICAgfSk7CiAgfQoKICBmdW5jdGlvbiB0b1NvcnRlZChsaXN0KSB7CiAgICByZXR1cm4gbGlzdC5zb3J0KChhLCBiKSA9PiBiLnRvdGFsQ2VudHMgLSBhLnRvdGFsQ2VudHMpOwogIH0KCiAgZnVuY3Rpb24gYWdncmVnYXRlKHJlY2VpcHRzKSB7CiAgICBjb25zdCBieUNhdGVnb3J5ID0ge307CiAgICBjb25zdCBieU1lcmNoYW50ID0ge307CiAgICBsZXQgdG90YWxDZW50cyA9IDA7CiAgICBmb3IgKGNvbnN0IHIgb2YgcmVjZWlwdHMpIHsKICAgICAgY29uc3QgY2VudHMgPSByLmFtb3VudENlbnRzIHx8IDA7CiAgICAgIHRvdGFsQ2VudHMgKz0gY2VudHM7CiAgICAgIGNvbnN0IGNhdCA9IHIuY2F0ZWdvcnkgfHwgJ090aGVyJzsKICAgICAgYnlDYXRlZ29yeVtjYXRdID0gYnlDYXRlZ29yeVtjYXRdIHx8IHsga2V5OiBjYXQsIGNvdW50OiAwLCB0b3RhbENlbnRzOiAwIH07CiAgICAgIGJ5Q2F0ZWdvcnlbY2F0XS5jb3VudCArPSAxOwogICAgICBieUNhdGVnb3J5W2NhdF0udG90YWxDZW50cyArPSBjZW50czsKICAgICAgY29uc3QgbWVyID0gci5tZXJjaGFudCB8fCAnVW5rbm93bic7CiAgICAgIGJ5TWVyY2hhbnRbbWVyXSA9IGJ5TWVyY2hhbnRbbWVyXSB8fCB7IGtleTogbWVyLCBjb3VudDogMCwgdG90YWxDZW50czogMCB9OwogICAgICBieU1lcmNoYW50W21lcl0uY291bnQgKz0gMTsKICAgICAgYnlNZXJjaGFudFttZXJdLnRvdGFsQ2VudHMgKz0gY2VudHM7CiAgICB9CiAgICByZXR1cm4gewogICAgICB0b3RhbENlbnRzLAogICAgICBjb3VudDogcmVjZWlwdHMubGVuZ3RoLAogICAgICBieUNhdGVnb3J5OiB0b1NvcnRlZChPYmplY3QudmFsdWVzKGJ5Q2F0ZWdvcnkpKSwKICAgICAgYnlNZXJjaGFudDogdG9Tb3J0ZWQoT2JqZWN0LnZhbHVlcyhieU1lcmNoYW50KSkKICAgIH07CiAgfQoKICB3aW5kb3cuUlNzdW1tYXJ5ID0geyBzdGFydE9mV2Vlaywgc3RhcnRPZk1vbnRoLCBuZXh0RGF5LCBpblJhbmdlLCBhZ2dyZWdhdGUgfTsKfSkoKTsK
+/* ReceiptSnap summary aggregations. Pure functions, no storage access. */
+(function () {
+  'use strict';
+
+  function startOfWeek(d) {
+    const x = new Date(d);
+    const day = (x.getDay() + 6) % 7; // Monday = 0
+    x.setDate(x.getDate() - day);
+    x.setHours(0, 0, 0, 0);
+    return x;
+  }
+
+  function startOfMonth(d) {
+    const x = new Date(d);
+    x.setDate(1);
+    x.setHours(0, 0, 0, 0);
+    return x;
+  }
+
+  function nextDay(x) {
+    const y = new Date(x);
+    y.setDate(y.getDate() + 1);
+    return y;
+  }
+
+  function inRange(receipts, start, end) {
+    const s = start.getTime();
+    const e = end.getTime();
+    return receipts.filter((r) => {
+      const t = new Date(r.dateISO).getTime();
+      return t >= s && t < e;
+    });
+  }
+
+  function toSorted(list) {
+    return list.sort((a, b) => b.totalCents - a.totalCents);
+  }
+
+  function aggregate(receipts) {
+    const byCategory = {};
+    const byMerchant = {};
+    let totalCents = 0;
+    for (const r of receipts) {
+      const cents = r.amountCents || 0;
+      totalCents += cents;
+      const cat = r.category || 'Other';
+      byCategory[cat] = byCategory[cat] || { key: cat, count: 0, totalCents: 0 };
+      byCategory[cat].count += 1;
+      byCategory[cat].totalCents += cents;
+      const mer = r.merchant || 'Unknown';
+      byMerchant[mer] = byMerchant[mer] || { key: mer, count: 0, totalCents: 0 };
+      byMerchant[mer].count += 1;
+      byMerchant[mer].totalCents += cents;
+    }
+    return {
+      totalCents,
+      count: receipts.length,
+      byCategory: toSorted(Object.values(byCategory)),
+      byMerchant: toSorted(Object.values(byMerchant))
+    };
+  }
+
+  window.RSsummary = { startOfWeek, startOfMonth, nextDay, inRange, aggregate };
+})();
