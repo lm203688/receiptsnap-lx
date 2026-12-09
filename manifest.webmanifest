@@ -1,1 +1,16 @@
-ewogICJuYW1lIjogIlJlY2VpcHRTbmFwIC0gTG9jYWwgUmVjZWlwdCBMZWRnZXIiLAogICJzaG9ydF9uYW1lIjogIlJlY2VpcHRTbmFwIiwKICAiZGVzY3JpcHRpb24iOiAiVHJhY2sgcmVjZWlwdHMgbG9jYWxseS4gTWFudWFsIGxlZGdlciwgd2Vla2x5ICYgbW9udGhseSBzdW1tYXJpZXMsIENTVi9KU09OIGV4cG9ydCwgYW5kIG9wdGlvbmFsIEFJIGV4dHJhY3Rpb24gd2l0aCB5b3VyIG93biBrZXkuIE5vIHNlcnZlcnMsIG5vIGFjY291bnRzLCBubyB0ZWxlbWV0cnkuIiwKICAic3RhcnRfdXJsIjogIi4vaW5kZXguaHRtbCIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiI2Y3ZjhmYiIsCiAgInRoZW1lX2NvbG9yIjogIiM2MzY2ZjEiLAogICJvcmllbnRhdGlvbiI6ICJhbnkiLAogICJjYXRlZ29yaWVzIjogWyJwcm9kdWN0aXZpdHkiLCAidXRpbGl0aWVzIl0sCiAgImljb25zIjogWwogICAgeyAic3JjIjogImljb25zL2ljb24tNDQucG5nIiwgInNpemVzIjogIjQ0eDQ0IiwgInR5cGUiOiAiaW1hZ2UvcG5nIiB9LAogICAgeyAic3JjIjogImljb25zL2ljb24tMTkyLnBuZyIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiB9LAogICAgeyAic3JjIjogImljb25zL2ljb24tNTEyLnBuZyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIiB9CiAgXQp9Cg==
+{
+  "name": "ReceiptSnap - Local Receipt Ledger",
+  "short_name": "ReceiptSnap",
+  "description": "Track receipts locally. Manual ledger, weekly & monthly summaries, CSV/JSON export, and optional AI extraction with your own key. No servers, no accounts, no telemetry.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#6366f1",
+  "orientation": "any",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icon-44.png", "sizes": "44x44", "type": "image/png" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
