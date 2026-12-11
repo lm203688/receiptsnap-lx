@@ -96,7 +96,12 @@
           </div>
           <p id="ai-status" class="muted"></p>
           <p class="muted small">Your key is stored only for this session (cleared when you close the tab) and is never sent to our servers. AI extraction sends only the current image from your browser directly to the provider you configure. We are not in the middle and never store it.</p>
-          <button id="ai-upgrade" type="button" class="ghost" disabled>Unlimited AI — coming soon</button>
+          <button id="ai-upgrade" type="button" class="ghost">Unlimited AI ($19) — upgrade</button>
+          <div class="row">
+            <input id="rs-key" type="text" placeholder="License key" />
+            <button id="rs-verify" type="button" class="ghost">Verify key</button>
+          </div>
+          <p id="rs-status" class="muted small">After checkout, paste your license key and verify.</p>
         </div>
       </div>
     </section>
@@ -182,6 +187,7 @@
   <script src="js/export.js"></script>
   <script src="js/extract.js"></script>
   <script src="js/limit.js"></script>
+  <script src="js/license.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
