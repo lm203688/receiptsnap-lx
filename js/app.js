@@ -216,7 +216,7 @@
     const status = $('scan-status');
     const file = $('scan-file').files[0];
     if (!file) { status.textContent = 'Choose an image first.'; return; }
-    if (!window.RSlimit.canExtract()) {
+    if (!window.RSlicense.isPro() && !window.RSlimit.canExtract()) {
       status.textContent = 'AI extraction limit reached for this month — manual entry is always free.';
       return;
     }
@@ -260,6 +260,14 @@
     $('ai-status').textContent = 'Key forgotten. It is no longer stored for this session.';
   }
 
+  async function onVerifyLicense() {
+    const statusEl = $('rs-status');
+    const key = $('rs-key').value;
+    statusEl.textContent = 'Verifying…';
+    const r = await window.RSlicense.verifyLicense(key);
+    statusEl.textContent = r.valid ? 'Pro is active. Unlimited AI is unlocked.' : (r.error || 'Invalid license key.');
+  }
+
   function showError(msg) {
     const errEl = $('form-error');
     errEl.textContent = msg;
@@ -287,6 +295,8 @@
     $('scan-file').addEventListener('change', onScan);
     $('ai-test').addEventListener('click', onTestConnection);
     $('ai-forget').addEventListener('click', onForgetKey);
+    $('ai-upgrade').addEventListener('click', () => window.RSlicense.openCheckout());
+    $('rs-verify').addEventListener('click', onVerifyLicense);
     $('ledger-list').addEventListener('click', (e) => {
       const btn = e.target.closest('button[data-act]');
       if (!btn) return;
