@@ -11,7 +11,8 @@ const ASSETS = [
   './js/summary.js',
   './js/export.js',
   './js/extract.js',
-  './js/limit.js'
+  './js/limit.js',
+  './js/license.js'
 ];
 
 self.addEventListener('install', (e) => {
